@@ -1,1 +1,1 @@
-Welcome to the nnow wiki!
+Welcome to the **NEVER NEEDED OR WANTED** wiki!
